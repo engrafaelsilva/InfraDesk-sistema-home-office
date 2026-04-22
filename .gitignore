@@ -1,0 +1,88 @@
+############################
+# 🚫 Build
+############################
+target/
+build/
+out/
+
+############################
+# 🚫 Logs
+############################
+*.log
+logs/
+
+############################
+# 🚫 OS Files
+############################
+.DS_Store
+Thumbs.db
+
+############################
+# 🚫 IDEs
+############################
+
+# IntelliJ
+.idea/
+*.iml
+*.iws
+*.ipr
+
+# VS Code
+.vscode/
+
+# Eclipse / STS
+.apt_generated
+.classpath
+.factorypath
+.project
+.settings
+.springBeans
+.sts4-cache
+
+# NetBeans
+/nbproject/private/
+/nbbuild/
+/dist/
+/nbdist/
+/.nb-gradle/
+
+############################
+# 🚫 Maven Wrapper (opcional)
+############################
+# (pode deixar ou remover, geralmente mantém)
+#mvnw
+#mvnw.cmd
+.mvn/wrapper/maven-wrapper.jar
+
+############################
+# 🚫 ENV / SECRETS 🔥
+############################
+.env
+.env.*
+application.yaml
+application.yml
+application.properties
+
+############################
+# 🚫 Docker
+############################
+docker-compose.override.yml
+
+############################
+# 🚫 Database / local files
+############################
+*.db
+*.sqlite
+*.sqlite3
+
+############################
+# 🚫 Misc
+############################
+*.swp
+*.swo
+
+############################
+# ✅ Permitir configs exemplo
+############################
+!application-example.yaml
+!application-example.yml
